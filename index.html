@@ -240,7 +240,7 @@ footer .script{font-size:clamp(42px,8vw,62px);color:var(--gold2);line-height:1.1
   <h1 class="script rv d3">Raghavendhar</h1>
   <div class="parents rv d3">Son of <b>Patnam Veeriah &amp; Vimalamma</b></div>
   <svg class="rule rv d3" viewBox="0 0 320 18" aria-hidden="true"><path d="M0 9h130M190 9h130" stroke="#c99a2e"/><path d="M160 1l9 8-9 8-9-8z" fill="#c99a2e"/><circle cx="138" cy="9" r="3" fill="#c99a2e"/><circle cx="182" cy="9" r="3" fill="#c99a2e"/></svg>
-  <div class="date rv d3">Monday, 14 December 2026 · 10:30 AM</div>
+  <div class="date rv d3">Sunday, 13 December 2026 · 10:30 AM</div>
   <div class="scroll-hint label">Scroll down ↓</div>
 </section>
 
@@ -260,7 +260,7 @@ footer .script{font-size:clamp(42px,8vw,62px);color:var(--gold2);line-height:1.1
   <h2 class="script rv">The Muhurtham</h2>
   <p class="sub rv d1">Your presence and blessings will make our special day even more memorable.</p>
   <div class="cards">
-    <div class="card rv d1"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4"><rect x="7" y="10" width="34" height="31" rx="4"/><path d="M7 19h34M16 6v8M32 6v8"/><circle cx="24" cy="30" r="3" fill="currentColor"/></svg><h3>Date</h3><p>Monday</p><small>December 14, 2026</small></div>
+    <div class="card rv d1"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4"><rect x="7" y="10" width="34" height="31" rx="4"/><path d="M7 19h34M16 6v8M32 6v8"/><circle cx="24" cy="30" r="3" fill="currentColor"/></svg><h3>Date</h3><p>Sunday</p><small>December 13, 2026</small></div>
     <div class="card rv d2"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4"><circle cx="24" cy="24" r="17"/><path d="M24 14v10l7 5"/></svg><h3>Sumuhurtham</h3><p>10:30 AM</p><small>Please arrive a little early</small></div>
     <div class="card rv d3"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M24 43s-13-12.5-13-23a13 13 0 0 1 26 0c0 10.5-13 23-13 23z"/><circle cx="24" cy="20" r="5"/></svg><h3>Venue</h3><p>Hindu Temple of Greater Cincinnati</p><small>720 Barg Salt Run Rd, Cincinnati, OH 45244</small></div>
   </div>
@@ -421,10 +421,10 @@ $('feet').innerHTML=vows.map((v,i)=>`<div class="foot" style="transition-delay:$
 /* ---------- links ---------- */
 const venue='Hindu Temple of Greater Cincinnati, 720 Barg Salt Run Rd, Cincinnati, OH 45244';
 $('maps').href='https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(venue);
-$('cal').href='https://calendar.google.com/calendar/render?action=TEMPLATE&text='+encodeURIComponent('Wedding of Gowthami & Raghavendhar')+'&dates=20261214T153000Z/20261214T193000Z&details='+encodeURIComponent('Sumuhurtham at 10:30 AM')+'&location='+encodeURIComponent(venue);
+$('cal').href='https://calendar.google.com/calendar/render?action=TEMPLATE&text='+encodeURIComponent('Wedding of Gowthami & Raghavendhar')+'&dates=20261213T153000Z/20261213T193000Z&details='+encodeURIComponent('Sumuhurtham at 10:30 AM')+'&location='+encodeURIComponent(venue);
 
 /* ---------- countdown ---------- */
-const target=new Date('2026-12-14T10:30:00-05:00').getTime();
+const target=new Date('2026-12-13T10:30:00-05:00').getTime();
 const pad=n=>String(n).padStart(2,'0');
 let timer=0;
 const tick=()=>{
