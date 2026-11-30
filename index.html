@@ -25,13 +25,12 @@ h1,h2,h3{margin:0;font-weight:600}
 /* ---------- Doors ---------- */
 #gate{position:fixed;inset:0;z-index:20;perspective:1600px;display:flex;background:var(--deep);cursor:pointer}
 .door{flex:1;position:relative;transition:transform 2.4s cubic-bezier(.6,.05,.25,1);background:
-  radial-gradient(circle at 50% 50%,#8e1a2b 0 30%,transparent 31%),
   repeating-linear-gradient(90deg,rgba(0,0,0,.18) 0 2px,transparent 2px 22px),
   linear-gradient(160deg,#8b1526,#5a0a17);border:6px solid var(--gold);box-shadow:inset 0 0 0 3px #7a5a12,inset 0 0 60px rgba(0,0,0,.55);overflow:hidden}
 .door.l{transform-origin:left center;border-right-width:3px}
 .door.r{transform-origin:right center;border-left-width:3px}
-.door svg{position:absolute;inset:0;width:100%;height:100%}
-.knock{position:absolute;top:50%;width:26px;height:26px;border-radius:50%;border:4px solid var(--gold2);box-shadow:0 2px 6px #000}
+.door svg{position:absolute;inset:6% 8%;width:84%;height:88%}
+.knock{position:absolute;top:88%;width:26px;height:26px;border-radius:50%;border:4px solid var(--gold2);box-shadow:0 2px 6px #000}
 .door.l .knock{right:14px}.door.r .knock{left:14px}
 #gate.open .door.l{transform:rotateY(-105deg)}
 #gate.open .door.r{transform:rotateY(105deg)}
@@ -84,13 +83,13 @@ h1,h2,h3{margin:0;font-weight:600}
 .divider{height:34px;background:var(--ivory) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='68' height='34' viewBox='0 0 68 34'%3E%3Cg fill='none' stroke='%23c99a2e' stroke-width='1.6'%3E%3Cpath d='M34 28c-6-4-8-11-0-20c8 9 6 16 0 20z' fill='%23e8507a' fill-opacity='.25'/%3E%3Cpath d='M34 28c-10-1-15-7-14-14c8 1 13 7 14 14zM34 28c10-1 15-7 14-14c-8 1-13 7-14 14z'/%3E%3Cpath d='M0 30h68'/%3E%3Ccircle cx='4' cy='30' r='2' fill='%23c99a2e'/%3E%3C/g%3E%3C/svg%3E") repeat-x center/68px 34px}
 main.walkin{animation:walkin 1.9s cubic-bezier(.2,.7,.2,1) both}
 @keyframes walkin{from{transform:scale(1.18) translateY(30px);filter:blur(8px) brightness(1.3);opacity:0}to{transform:none;filter:none;opacity:1}}
-.torana{position:absolute;left:0;right:0;top:0;height:clamp(90px,16vh,150px);z-index:3;pointer-events:none;transition:transform 1.6s ease,opacity 1.2s}
+.torana{position:absolute;left:0;right:0;top:0;width:100%;height:clamp(70px,12vh,120px);z-index:3;pointer-events:none;transition:transform 1.6s ease,opacity 1.2s}
 #gate.open .torana{transform:translateY(-110%);opacity:0}
 .card{transform-style:preserve-3d;will-change:transform;transition:transform .25s ease,box-shadow .25s}
 .card svg,.card h3,.card p{transform:translateZ(30px)}
 .card.rv{transition:opacity 1s ease,transform 1.1s cubic-bezier(.2,.7,.2,1)}
 /* saptapadi 3D */
-.agni{position:relative;height:clamp(280px,52vw,330px);perspective:900px;margin:20px auto 0;max-width:620px}
+.agni{position:relative;height:clamp(250px,44vw,300px);perspective:900px;margin:20px auto 0;max-width:620px}
 .agni .floor{position:absolute;left:50%;top:50%;width:min(400px,86vw);aspect-ratio:1;margin-left:calc(min(400px,86vw)/-2);margin-top:calc(min(400px,86vw)/-2);border-radius:50%;transform:rotateX(64deg);transform-style:preserve-3d;background:radial-gradient(circle,#7a1022 0 18%,#5a0a17 19% 21%,transparent 22%),repeating-radial-gradient(circle,rgba(241,212,138,.0) 0 26px,rgba(241,212,138,.25) 27px 28px),radial-gradient(circle,#6d0f1f,#3a0610 70%);box-shadow:0 0 0 3px var(--gold),0 0 60px rgba(255,170,60,.25)}
 .agni .ring{position:absolute;inset:0;border-radius:50%;animation:spin 60s linear infinite}
 .agni .fp{position:absolute;left:50%;top:50%;width:38px;height:58px;margin:-29px 0 0 -19px;opacity:0;transition:opacity .6s,filter .6s}
@@ -248,8 +247,8 @@ footer .script{font-size:clamp(42px,8vw,62px);color:var(--gold2);line-height:1.1
 <canvas id="fx" aria-hidden="true"></canvas>
 
 <div id="gate" role="button" tabindex="0" aria-label="Ring the bell and open the invitation">
-  <div class="door l"><svg viewBox="0 0 200 400" preserveAspectRatio="none" aria-hidden="true"><g id="carve" fill="none" stroke="#e0b44c" stroke-width="2"><rect x="18" y="18" width="164" height="364" rx="6"/><rect x="34" y="34" width="132" height="150" rx="66" ry="40"/><rect x="34" y="204" width="132" height="160" rx="6"/><circle cx="100" cy="284" r="34"/><circle cx="100" cy="284" r="20"/><path d="M100 250v68M66 284h68M76 260l48 48M124 260l-48 48"/><path d="M60 120q40-60 80 0q-40 30-80 0z"/><circle cx="100" cy="112" r="8" fill="#e0b44c"/></g></svg><span class="knock"></span></div>
-  <div class="door r"><svg viewBox="0 0 200 400" preserveAspectRatio="none" aria-hidden="true"><use href="#carve"/></svg><span class="knock"></span></div>
+  <div class="door l"><svg viewBox="0 0 200 400" preserveAspectRatio="xMidYMid meet" aria-hidden="true"><g id="carve" fill="none" stroke="#e0b44c" stroke-width="2"><rect x="18" y="18" width="164" height="364" rx="6"/><rect x="34" y="34" width="132" height="150" rx="66" ry="40"/><rect x="34" y="204" width="132" height="160" rx="6"/><circle cx="100" cy="284" r="34"/><circle cx="100" cy="284" r="20"/><path d="M100 250v68M66 284h68M76 260l48 48M124 260l-48 48"/><path d="M60 120q40-60 80 0q-40 30-80 0z"/><circle cx="100" cy="112" r="8" fill="#e0b44c"/></g></svg><span class="knock"></span></div>
+  <div class="door r"><svg viewBox="0 0 200 400" preserveAspectRatio="xMidYMid meet" aria-hidden="true"><use href="#carve"/></svg><span class="knock"></span></div>
   <svg class="torana" viewBox="0 0 400 120" preserveAspectRatio="none" aria-hidden="true"><defs><linearGradient id="tg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f6dc8e"/><stop offset=".5" stop-color="#c99a2e"/><stop offset="1" stop-color="#7a5a12"/></linearGradient></defs><path d="M0 0h400v46q-20 0-30 18q-10-18-30-18q-20 0-30 18q-10-18-30-18q-20 0-30 18q-10-18-30-18q-14 0-20 10q-6-10-20-10q-20 0-30 18q-10-18-30-18q-20 0-30 18q-10-18-30-18q-20 0-30 18q-10-18-30-18z" fill="url(#tg)"/><path d="M0 38h400" stroke="#5a0a17" stroke-width="2"/><g fill="#5a0a17"><circle cx="20" cy="22" r="5"/><circle cx="60" cy="22" r="5"/><circle cx="100" cy="22" r="5"/><circle cx="140" cy="22" r="5"/><circle cx="180" cy="22" r="5"/><circle cx="220" cy="22" r="5"/><circle cx="260" cy="22" r="5"/><circle cx="300" cy="22" r="5"/><circle cx="340" cy="22" r="5"/><circle cx="380" cy="22" r="5"/></g><path d="M188 46q12-30 12-46q0 16 12 46z" fill="#7a1022"/></svg>
   <div class="bells" aria-hidden="true">
     <svg viewBox="0 0 40 120"><g id="bell"><line x1="20" y1="0" x2="20" y2="62" stroke="#e0b44c" stroke-width="2"/><circle cx="20" cy="66" r="5" fill="#e0b44c"/><path d="M8 102q0-32 12-34q12 2 12 34z" fill="#d6a63a" stroke="#8a6414"/><rect x="4" y="100" width="32" height="6" rx="3" fill="#f1d48a"/><circle cx="20" cy="110" r="4" fill="#8a6414"/></g></svg>
@@ -614,9 +613,9 @@ const hero3d=()=>import('https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.
   const tc=document.createElement('canvas');tc.width=tc.height=64;const tx=tc.getContext('2d'),gr=tx.createRadialGradient(32,32,0,32,32,32);
   gr.addColorStop(0,'rgba(255,255,220,1)');gr.addColorStop(.25,'rgba(255,200,80,.9)');gr.addColorStop(.6,'rgba(255,120,20,.35)');gr.addColorStop(1,'rgba(255,80,0,0)');tx.fillStyle=gr;tx.fillRect(0,0,64,64);
   const fm=new T.SpriteMaterial({map:new T.CanvasTexture(tc),blending:T.AdditiveBlending,depthWrite:false,transparent:true});
-  const diyas=[];const D=innerWidth<600?5:7;
+  const diyas=[];const D=innerWidth<600?4:6;
   for(let i=0;i<D;i++){const grp=new T.Group(),m=new T.Mesh(lat,clay);grp.add(m);const f=new T.Sprite(fm);f.position.y=.62;f.scale.set(.55,.9,1);grp.add(f);const h=new T.Sprite(fm);h.position.y=.5;h.scale.set(2.2,2.2,1);h.material=fm;grp.add(h);
-    grp.position.set((i-(D-1)/2)*(innerWidth<600?1.9:2.9),-5.4+Math.abs(i-(D-1)/2)*.45,1-Math.abs(i-(D-1)/2)*.6);grp.rotation.x=.35;S.add(grp);diyas.push({grp,f,h,ph:Math.random()*6})}
+    {const sd=i%2?1:-1,k=i>>1,mob=innerWidth<600;grp.position.set(sd*((mob?2.9:5.6)+k*(mob?.5:1.5)),(mob?5.2:3.6)-k*(mob?3.2:2.6),mob?-1:-1.5-k*.6);if(mob)grp.scale.setScalar(.7)}grp.rotation.x=.35;S.add(grp);diyas.push({grp,f,h,ph:Math.random()*6})}
   let mx=0,my=0,tx2=0,ty2=0,vis=true,last=0;
   addEventListener('pointermove',e=>{mx=e.clientX/innerWidth-.5;my=e.clientY/innerHeight-.5},{passive:true});
   const size=()=>{const w=hero.clientWidth,h=hero.clientHeight;R.setSize(w,h,false);C.aspect=w/h;C.fov=w<600?58:42;C.updateProjectionMatrix()};
