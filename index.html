@@ -68,6 +68,11 @@ h1,h2,h3{margin:0;font-weight:600}
 .scroll-hint{margin-top:30px;font-size:14px;color:#8a5a14;animation:bob 1.8s infinite}
 @keyframes bob{50%{transform:translateY(6px)}}
 
+.notice{max-width:540px;margin:22px auto 0;padding:16px 20px;border-radius:16px;background:#fffdf7;border:2px solid var(--maroon);box-shadow:0 12px 30px -16px rgba(122,16,34,.55);display:grid;gap:6px;font-size:17px;line-height:1.45;color:#4a1a12}
+.notice b{font-family:Marcellus,serif;font-weight:400;color:var(--maroon);font-size:18px}
+.notice strong{color:var(--maroon)}
+.doornote{display:inline-block;margin-top:12px;padding:6px 14px;border-radius:20px;background:var(--gold2);color:var(--deep);font:15px Marcellus,serif}
+
 /* ---------- Bands ---------- */
 .band{padding:clamp(60px,9vw,104px) max(5vw,18px);text-align:center;position:relative}
 .band h2{font-size:clamp(42px,8vw,66px);line-height:1.05;color:var(--maroon)}
@@ -209,6 +214,7 @@ footer .script{font-size:clamp(42px,8vw,62px);color:var(--gold2);line-height:1.1
     <div class="dear" id="dear"></div>
     <div class="script">Shubha Vivaham</div>
     <div style="font-size:18px;color:#fbe6b8">Gowthami &amp; Raghavendhar</div>
+    <div class="doornote">New date &amp; venue: Sunday, Dec 13 · Middletown, OH</div>
     <span class="hint label">Tap to ring the bell &amp; enter</span>
   </div>
 </div>
@@ -240,13 +246,14 @@ footer .script{font-size:clamp(42px,8vw,62px);color:var(--gold2);line-height:1.1
   <h1 class="script rv d3">Raghavendhar</h1>
   <div class="parents rv d3">Son of <b>Patnam Veeriah &amp; Vimalamma</b></div>
   <svg class="rule rv d3" viewBox="0 0 320 18" aria-hidden="true"><path d="M0 9h130M190 9h130" stroke="#c99a2e"/><path d="M160 1l9 8-9 8-9-8z" fill="#c99a2e"/><circle cx="138" cy="9" r="3" fill="#c99a2e"/><circle cx="182" cy="9" r="3" fill="#c99a2e"/></svg>
-  <div class="date rv d3">Sunday, 13 December 2026 · 10:30 AM</div>
+  <div class="date rv d3">Sunday, 13 December 2026 · 11:43 AM</div>
+  <div class="notice rv d3" role="note"><b>Please note: the wedding date and venue have changed.</b><span>The wedding is now on <strong>Sunday, December 13, 2026</strong> at <strong>Royal Blue Event Center</strong>, 6459 Manchester Rd, Middletown, OH 45005.</span><span>Kindly arrive at the venue before the Muhurtham at <strong>11:43 AM</strong>.</span></div>
   <div class="scroll-hint label">Scroll down ↓</div>
 </section>
 
 <section class="band maroon">
   <h2 class="script rv">Counting the days</h2>
-  <p class="sub rv d1">Until the Sumuhurtham at 10:30 AM, Eastern time</p>
+  <p class="sub rv d1">Until the Muhurtham at 11:43 AM, Eastern time</p>
   <svg class="kolam" id="kolam" viewBox="-160 -160 320 320" aria-hidden="true"></svg>
   <div class="count rv" id="count" aria-live="polite">
     <div><b id="cd">--</b><span>Days</span></div>
@@ -261,8 +268,8 @@ footer .script{font-size:clamp(42px,8vw,62px);color:var(--gold2);line-height:1.1
   <p class="sub rv d1">Your presence and blessings will make our special day even more memorable.</p>
   <div class="cards">
     <div class="card rv d1"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4"><rect x="7" y="10" width="34" height="31" rx="4"/><path d="M7 19h34M16 6v8M32 6v8"/><circle cx="24" cy="30" r="3" fill="currentColor"/></svg><h3>Date</h3><p>Sunday</p><small>December 13, 2026</small></div>
-    <div class="card rv d2"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4"><circle cx="24" cy="24" r="17"/><path d="M24 14v10l7 5"/></svg><h3>Sumuhurtham</h3><p>10:30 AM</p><small>Please arrive a little early</small></div>
-    <div class="card rv d3"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M24 43s-13-12.5-13-23a13 13 0 0 1 26 0c0 10.5-13 23-13 23z"/><circle cx="24" cy="20" r="5"/></svg><h3>Venue</h3><p>Hindu Temple of Greater Cincinnati</p><small>720 Barg Salt Run Rd, Cincinnati, OH 45244</small></div>
+    <div class="card rv d2"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4"><circle cx="24" cy="24" r="17"/><path d="M24 14v10l7 5"/></svg><h3>Muhurtham</h3><p>11:43 AM</p><small>Please arrive at the venue before the Muhurtham</small></div>
+    <div class="card rv d3"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M24 43s-13-12.5-13-23a13 13 0 0 1 26 0c0 10.5-13 23-13 23z"/><circle cx="24" cy="20" r="5"/></svg><h3>Venue</h3><p>Royal Blue Event Center</p><small>6459 Manchester Rd, Middletown, OH 45005</small></div>
   </div>
   <div class="btns rv">
     <a class="btn" id="maps" target="_blank" rel="noopener">Get directions</a>
@@ -284,11 +291,6 @@ footer .script{font-size:clamp(42px,8vw,62px);color:var(--gold2);line-height:1.1
   <div class="feet" id="feet"></div>
 </section>
 
-<section class="band" style="background:#f6e6c2">
-  <h2 class="script rv">The invitation</h2>
-  <p class="sub rv d1">Tap the card to see it full size.</p>
-  <div class="invite rv d2" id="invite"><img id="cardimg" alt="Wedding invitation card for Gowthami Pothula and Raghavendhar Yadav Patnam" src="card.jpg"></div>
-</section>
 
 <section class="band">
   <h2 class="script rv">Shower your blessings</h2>
@@ -360,7 +362,6 @@ footer .script{font-size:clamp(42px,8vw,62px);color:var(--gold2);line-height:1.1
   </details>
 </footer>
 
-<div id="lightbox" role="dialog" aria-label="Invitation card"><img id="lbimg" alt="Wedding invitation card, full size"></div>
 
 <script>
 {
@@ -398,7 +399,7 @@ if(guest){$('dear').textContent='Dear '+guest+',';$('invline').textContent='Dear
 
 /* ---------- ritual journey ---------- */
 const rituals=[
-  ['Jeelakarra Bellam','జీలకర్ర బెల్లం','At the exact muhurtham, 10:30 AM, the bride and groom place a paste of cumin and jaggery on each other\'s heads, a promise to stay together through the bitter and the sweet.'],
+  ['Jeelakarra Bellam','జీలకర్ర బెల్లం','At the exact muhurtham, 11:43 AM, the bride and groom place a paste of cumin and jaggery on each other\'s heads, a promise to stay together through the bitter and the sweet.'],
   ['Mangalya Dharanam','మాంగల్య ధారణ','The groom ties the sacred mangalsutra around the bride\'s neck with three knots, as the nadaswaram plays and the elders bless them.'],
   ['Talambralu','తలంబ్రాలు','The happiest moment: the couple shower each other with turmeric rice and pearls, a wish for a home full of plenty and joy.'],
   ['Saptapadi','సప్తపది','Hand in hand, they take seven steps around the sacred fire and become partners for life.']
@@ -419,12 +420,12 @@ const footSvg=`<svg viewBox="0 0 42 66" aria-hidden="true"><path d="M21 22c9 0 1
 $('feet').innerHTML=vows.map((v,i)=>`<div class="foot" style="transition-delay:${i*.35}s">${footSvg}<b>Step ${i+1}</b><span>${esc(v)}</span></div>`).join('');
 
 /* ---------- links ---------- */
-const venue='Hindu Temple of Greater Cincinnati, 720 Barg Salt Run Rd, Cincinnati, OH 45244';
-$('maps').href='https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(venue);
-$('cal').href='https://calendar.google.com/calendar/render?action=TEMPLATE&text='+encodeURIComponent('Wedding of Gowthami & Raghavendhar')+'&dates=20261213T153000Z/20261213T193000Z&details='+encodeURIComponent('Sumuhurtham at 10:30 AM')+'&location='+encodeURIComponent(venue);
+const venue='Royal Blue Event Center, 6459 Manchester Rd, Middletown, OH 45005';
+$('maps').href='https://maps.app.goo.gl/XwGp5HXNi5kaVvts9';
+$('cal').href='https://calendar.google.com/calendar/render?action=TEMPLATE&text='+encodeURIComponent('Wedding of Gowthami & Raghavendhar')+'&dates=20261213T164300Z/20261213T204300Z&details='+encodeURIComponent('Muhurtham at 11:43 AM. Please arrive at the venue before the Muhurtham.')+'&location='+encodeURIComponent(venue);
 
 /* ---------- countdown ---------- */
-const target=new Date('2026-12-13T10:30:00-05:00').getTime();
+const target=new Date('2026-12-13T11:43:00-05:00').getTime();
 const pad=n=>String(n).padStart(2,'0');
 let timer=0;
 const tick=()=>{
@@ -536,11 +537,6 @@ const openGate=()=>{
 };
 gate.addEventListener('click',openGate);
 gate.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();openGate()}});
-
-/* ---------- lightbox ---------- */
-$('invite').addEventListener('click',()=>{$('lbimg').src=$('cardimg').src;$('lightbox').classList.add('on')});
-$('lightbox').addEventListener('click',()=>$('lightbox').classList.remove('on'));
-addEventListener('keydown',e=>{if(e.key==='Escape')$('lightbox').classList.remove('on')});
 
 /* ---------- akshinthalu blessings ---------- */
 let blessings=0;
